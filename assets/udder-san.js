@@ -13,5 +13,5 @@ let x0=null;const st=g.querySelector('.ug-stage');
 st.addEventListener('pointerdown',e=>{x0=e.clientX});st.addEventListener('pointerup',e=>{if(x0===null)return;const d=e.clientX-x0;if(Math.abs(d)>40)go(i+(d<0?1:-1));x0=null});
 // vídeo: se o arquivo existir, troca o espaço reservado pelo player; autoplay mudo só sem prefers-reduced-motion
 if(v){fetch(v.dataset.src,{method:'HEAD'}).then(r=>{if(r.ok){v.muted=true;v.src=v.dataset.src;v.hidden=false;
-if(v.textTracks[0])v.textTracks[0].mode='showing';const ph=g.querySelector('.ug-vph');if(ph)ph.remove();ready=true;auto()}}).catch(()=>{})}
+const ph=g.querySelector('.ug-vph');if(ph)ph.remove();ready=true;auto()}}).catch(()=>{})}
 go(0)})();
