@@ -39,3 +39,16 @@ body.p-udder .buybox h1 .accent{color:var(--c-prod)}
 .ug-thumbs .vt{background:#01150c url("img/udder-san-video-poster.webp") center/contain no-repeat}
 .ug-thumbs .vt svg{filter:drop-shadow(0 1px 3px rgba(0,0,0,.8))}
 .ug-nav:focus-visible{outline-offset:-3px}
+
+/* Bloco técnico da página (dados do Boletim e da FDS) */
+.us-spec h3{margin:36px 0 14px;font-size:1.15rem}
+.us-spec h3:first-child{margin-top:0}
+.us-adv{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:10px 28px}
+.us-adv li{position:relative;padding-left:22px;font-size:14.5px;line-height:1.45}
+.us-adv li::before{content:"→";position:absolute;left:0;color:var(--c-prod);font-weight:700}
+.us-spec .us-copy{margin:0 0 12px;font-size:14.5px;line-height:1.55;max-width:72ch}
+.us-spec .notice{margin-top:4px}
+.us-spec .notice p{margin:0 0 8px}
+.us-spec .notice p:last-child{margin:0}
+.us-spec .notice ul{margin:8px 0 10px;padding-left:1.2em}
+@media (max-width:700px){.us-adv{grid-template-columns:1fr}}
