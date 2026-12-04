@@ -236,3 +236,7 @@ header.site .tag-prov{margin-left:-6px}
 .pcard .pdesc{margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--c-text-muted)}
 .fonte{margin:8px 0 0;font-size:11.5px;color:var(--c-text-muted);line-height:1.4}.fonte a{color:var(--c-green-text)}
 .pcard .fonte a{position:relative;z-index:3}
+
+/* Card de catálogo sem foto de embalagem: mantém o espaço da foto, sem imagem. */
+.pcard.v2 .pshot.no-photo{width:100%}
+.pcard.v2 .pshot.no-photo::before{content:"";display:block;width:100%;max-width:525px;margin:0 auto;aspect-ratio:525/375}
